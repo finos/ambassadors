@@ -63,7 +63,7 @@ Participating in the FINOS Ambassador Program offers a range of valuable benefit
 | **Shun Tanai** | Associate Principal Solution Architect, Red Hat |
 | **Ricardo Amarilla** | Senior Solutions Architect, GitLab |
 | **Hiroto Ebara** | Senior Researcher, Hitachi, Ltd |
-| **Steven Tebbe** | Lecturer, Executive MBA, HEG School of Management, Fribourg |
+| **Steven Tebbe** | Professor of Practice, Executive MBA, HEG School of Management, Fribourg |
 | **Juan Andrés Antoniuk** | Legacy Modernization & Open-Source Tooling Consultant |
 
 ## Ambassador Map
